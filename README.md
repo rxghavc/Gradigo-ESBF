@@ -1,6 +1,31 @@
-# First Job Navigator
+# Gradigo - Financial Readiness Platform
 
-A full stack web application designed to help young adults navigate key life decisions including budgeting, pensions, moving out, learning resources, and career readiness.
+🏆 1st Place ([ESBF](https://esbf.org.uk/about-esbf/) Green Tech Jam) -> https://esbf.org.uk/university-competitions/2026/green-tech-jam/
+
+Special thank you to Andrew Crossan for hosting this competition and to Dr Dany Varghese for being our project sponsor and reviewing our project at every stage when we went from concept -> production.
+
+## Description
+
+The transition from university to full-time employment introduces financial responsibilities that many graduates are not fully prepared for. Concepts such as taxation, budgeting, pension contributions, and regional cost-of-living differences can be difficult to interpret, particularly for individuals managing their finances independently for the first time. Although information on these topics is widely available, it is often fragmented and not presented in a way that supports practical decision-making. This project proposes the development of Gradigo, a web-based platform designed to support early-career professionals in navigating these challenges. The platform integrates financial simulations, budgeting tools, and educational resources within a single interface, providing users with a structured way to engage with their finances.
+
+## Team
+
+The project is delivered by Team Sharkey, consisting of the following members: 
+
+- Hassaan Alvi (Project Manager | DevOps Lead)
+- Abdul Moiz Malik (Lead Backend Engineer | Solutions Architect)
+- Mohammad Jafari-Fini (Full-stack Engineer | AI Integration Specialist)
+- Mohamed Kordofani (Lead Backend Engineer | Solutions Architect |  DevOps Engineer (Deployment Strategies))
+- Awab Ahmed  (Frontend Engineer | QA Tester)
+- Sai Raghavan Commandur (Lead Frontend Engineer | Solutions Architect | QA Tester)
+
+Each team member contributes has responsibilities are distributed based on technical focus areas such as frontend development, backend development, system architecture, documentation and infrastructure.
+
+## My Work
+
+I contributed to Gradigo as one of the main frontend engineers on the 6-person team, with a focus on frontend architecture, reusable components, frontend testing, and the Move-Out Readiness Tool. I helped define shared React/Next.js component patterns across the application, including common navigation and layout components, so feature pages could be built more consistently across the team. I also wrote the majority of the frontend Jest unit/system tests and contributed to architecture, database relationship, design, and technical-stack discussions documented in the project deliverables.
+
+My main feature ownership was the Move-Out Readiness Tool, which helps graduates assess whether they are financially ready to relocate by combining affordability, living-cost, and location-based factors into an explainable user flow. I built the feature UI and supported the Mapbox integration used to visualise location context, with a focus on making the result understandable rather than presenting users with a black-box score. I also contributed to project documentation, meeting minutes, and final reporting, helping the team communicate technical decisions and trade-offs throughout the ESBF Green Tech Jam.
 
 ## Tech Stack
 
